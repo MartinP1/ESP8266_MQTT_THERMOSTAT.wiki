@@ -78,4 +78,8 @@ Connecting to MQTT...
 
 ### Push binaries to SMB-Share and programm ESP on different system
 
-TODO
+```
+artin@DebianTest:~$ pipx install esptool
+⣻ upgrading shared libraries
+```
+
