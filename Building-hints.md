@@ -3,6 +3,7 @@
 ## Arduino
 
 * built with IDE 2.x.y
+* Local project path is "/home/martin/github/ESP8266_MQTT_THERMOSTAT"
 
 ### Retrieve path for binary
 
