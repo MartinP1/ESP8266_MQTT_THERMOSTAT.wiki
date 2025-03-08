@@ -27,7 +27,7 @@ Connecting...
 Chip is ESP32-S2FNR2 (revision v0.0)
 ```
 
-## Find device 
+### Find device 
 ```
 oot@pve:~# udevadm info /dev/ttyACM0
 P: /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.0/tty/ttyACM0
@@ -73,73 +73,5 @@ Found device 2 with address: 3C13E381F66D
 3C610457DB22 
 Connected to Wi-Fi -  Signal strength:-54
 Connecting to MQTT...
-
-martin@DebianTest:~$ sudo cu -s 9600 -l /dev/ttyACM0
-Connected.
-*** SETUP ***
-INFO: MqttName thermostat
-INFO: Debug 0
-Client thermostat Connecting to Wi-Fi...Hilgenloh13
-Locating devices...Found 3 devices.
-Found device 0 with address: 3C1E0457CBD0 
-Found device 1 with address: 3C610457DB22 
-Found device 2 with address: 3C13E381F66D 
- swap devices ....
-1 <-> 2swapped
-0 <-> 1swapped
-3C13E381F66D 
-3C1E0457CBD0 
-3C610457DB22 
-Connected to Wi-Fi -  Signal strength:-54
-Connecting to MQTT...martin@DebianTest:~$ sudo cu -s 9600 -l /dev/ttyACM0
-Connected.
-*** SETUP ***
-INFO: MqttName thermostat
-INFO: Debug 0
-Client thermostat Connecting to Wi-Fi...Hilgenloh13
-Locating devices...Found 3 devices.
-Found device 0 with address: 3C1E0457CBD0 
-Found device 1 with address: 3C610457DB22 
-Found device 2 with address: 3C13E381F66D 
- swap devices ....
-1 <-> 2swapped
-0 <-> 1swapped
-3C13E381F66D 
-3C1E0457CBD0 
-3C610457DB22 
-Connected to Wi-Fi -  Signal strength:-54
-Connecting to MQTT...martin@DebianTest:~$ sudo cu -s 9600 -l /dev/ttyACM0
-Connected.
-*** SETUP ***
-INFO: MqttName thermostat
-INFO: Debug 0
-Client thermostat Connecting to Wi-Fi...Hilgenloh13
-Locating devices...Found 3 devices.
-Found device 0 with address: 3C1E0457CBD0 
-Found device 1 with address: 3C610457DB22 
-Found device 2 with address: 3C13E381F66D 
- swap devices ....
-1 <-> 2swapped
-0 <-> 1swapped
-3C13E381F66D 
-3C1E0457CBD0 
-3C610457DB22 
-Connected to Wi-Fi -  Signal strength:-54
-Connecting to MQTT...martin@DebianTest:~$ sudo cu -s 9600 -l /dev/ttyACM0
-Connected.
-*** SETUP ***
-INFO: MqttName thermostat
-INFO: Debug 0
-Client thermostat Connecting to Wi-Fi...Hilgenloh13
-Locating devices...Found 3 devices.
-Found device 0 with address: 3C1E0457CBD0 
-Found device 1 with address: 3C610457DB22 
-Found device 2 with address: 3C13E381F66D 
- swap devices ....
-1 <-> 2swapped
-0 <-> 1swapped
-3C13E381F66D 
-3C1E0457CBD0 
-3C610457DB22 
 ....
 ```
