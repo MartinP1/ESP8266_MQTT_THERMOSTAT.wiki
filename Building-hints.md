@@ -75,3 +75,7 @@ Connected to Wi-Fi -  Signal strength:-54
 Connecting to MQTT...
 ....
 ```
+
+### Push binaries to SMB-Share and programm ESP on different system
+
+TODO
