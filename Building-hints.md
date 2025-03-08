@@ -1,10 +1,10 @@
-= IDEs
+= IDEs =
 
-== Arduino
+== Arduino ==
 
 * built with IDE 2.x.y
 
-=== Retrieve path for binary
+=== Retrieve path for binary ===
 Sample Output of build process
 
 ```
