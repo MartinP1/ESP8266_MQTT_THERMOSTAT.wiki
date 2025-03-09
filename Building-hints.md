@@ -89,7 +89,7 @@ artin@DebianTest:~$ pipx install esptool
 
 See https://github.com/me-no-dev/ESPAsyncWebServer/issues/1455
 
-Downgraded to 3.0.7 - fixed problems with 3.1.0
+Downgraded to 3.0.7 - fixed problems with 3.1.0 and 3.1.1 (No newer Versions available)
 
 ```
 11:19:07.396 -> *** SETUP ***
