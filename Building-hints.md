@@ -83,4 +83,28 @@ Connecting to MQTT...
 artin@DebianTest:~$ pipx install esptool
 ⣻ upgrading shared libraries
 ```
+## Regressions, related Bugs
+
+### 09-MAR-2025 Boot Loop in 3.1.0 version of ESP32
+
+See https://github.com/me-no-dev/ESPAsyncWebServer/issues/1455
+
+Downgraded to 3.0.7 - fixed problems with 3.1.0
+
+```
+11:19:07.396 -> *** SETUP ***
+11:19:07.428 -> INFO: MqttName TestThern
+11:19:07.428 -> WARN: No Debug setting found in preferences
+11:19:07.428 -> Client TestThern Connecting to Wi-Fi...Hilgenloh13
+11:19:07.524 -> Locating devices...Found 0 devices.
+11:19:07.524 ->  swap devices ....
+11:19:13.781 -> Connected to Wi-Fi -  Signal strength:-71
+11:19:13.781 -> Connecting to MQTT...
+11:19:13.781 -> 
+11:19:13.781 -> assert failed: tcp_alloc /IDF/components/lwip/lwip/src/core/tcp.c:1851 (Required to lock TCPIP core functionality!)
+11:19:13.781 -> 
+11:19:13.781 -> 
+11:19:13.781 -> Backtrace: 0x40082881:0x3ffb5260 0x4008c689:0x3ffb5280 0x40092ada:0x3ffb52a0 0x400f3313:0x3ffb53d0 0x400f3489:0x3ffb53f0 0x400dad5b:0x3ffb5410 0x400d2fac:0x3ffb5460 0x400d3247:0x3ffb54a0 0x400d3273:0x3ffb54c0 0x400d29b5:0x3ffb54e0 0x400d8099:0x3ffb55c0 0x400d80b5:0x3ffb56a0 0x4008d3d2:0x3ffb56c0
+```
+
 
