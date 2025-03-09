@@ -4,6 +4,10 @@
 
 * built with IDE 2.x.y
 * Local project path is "/home/martin/github/ESP8266_MQTT_THERMOSTAT"
+### Build Target
+
+* Tests with WEMOS D1 MINI ESP32
+* Productiv with LOLIN 
 
 ### Retrieve path for binary
 
