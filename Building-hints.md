@@ -7,7 +7,7 @@
 ### Build Target
 
 * Tests with WEMOS D1 MINI ESP32
-* Productiv with LOLIN 
+* Productive with LOLIN S2 mini
 
 ### Retrieve path for binary
 
