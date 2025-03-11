@@ -20,4 +20,4 @@ Thermostat started, 3 sensors ,3C13E381F66D/28 ,3C1E0457CBD0/28 ,3C610457DB22/28
 
 ![grafik](https://github.com/user-attachments/assets/1cd8bed9-d665-4ecc-8abf-0d97943bf3f3)
 
-
+(from https://www.analog.com/media/en/technical-documentation/data-sheets/ds18b20.pdf)
